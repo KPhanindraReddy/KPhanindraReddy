@@ -4,7 +4,9 @@
 
 I'm a software developer and researcher. I have a B.Tech in Computer Science and Engineering, and build tools for developers through [UniqueOSS](https://uniqueoss.com).
 
-<a href="https://github.com/sponsors/KPhanindraReddy"><img src="https://img.shields.io/badge/GitHub%20Sponsors-EA4AAA?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white" alt="Sponsor K. Phanindra Reddy on GitHub Sponsors"></a>
+<p align="center">
+  <a href="https://github.com/sponsors/KPhanindraReddy"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/uniqueopensource/.github/main/profile/assets/sponsor-dark.svg"><img src="https://raw.githubusercontent.com/uniqueopensource/.github/main/profile/assets/sponsor-light.svg" width="104" height="32" alt="Sponsor K. Phanindra Reddy on GitHub Sponsors"></picture></a><br>
+</p>
 
 ### Open source
 
